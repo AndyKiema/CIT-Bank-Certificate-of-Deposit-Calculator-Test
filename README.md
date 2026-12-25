@@ -60,7 +60,5 @@ Contributions to enhance testing coverage or fix identified issues are welcome. 
 2. Create a new branch for your feature or fix.
 3. Submit a pull request with a clear description of the changes.
 
-## License
-This project is licensed under the MIT License. See the `LICENSE` file for more details.
 
 
